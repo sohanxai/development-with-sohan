@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Main Hero Section */
+.hero{
+    width: 100%;
+    min-height: 100vh;
+
+    /* Two Background Images */
+    background-image: url(back-image.png), url(back-image2.png);
+
+    /* Background Sizes */
+    background-size: 35%, 80%;
+
+    /* No Repeat */
+    background-repeat: no-repeat, no-repeat;
+
+    /* Positions */
+    background-position: 70% bottom, center center;
+
+    padding: 10px 10%;
+    overflow: hidden;
+    position: relative;
+
+    /* Smooth Page Animation */
+    animation: fadein 3s ease;
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+/* Animated Logo */
+.logo{
+    width: 220px;
+
+    /* Slower Animation */
+    animation: zoom 5s infinite alternate;
+}
+
+/* Navigation Menu */
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+
+    transition: 0.5s;
+}
+
+nav ul li a:hover{
+    color: #c430d7;
+}
+
+/* Login Button */
+.login-btn{
+    text-decoration: none;
+    color: #333;
+    margin-right: 8px;
+
+    transition: 0.5s;
+}
+
+.login-btn:hover{
+    color: #c430d7;
+}
+
+/* Main Buttons */
+.btn{
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 40px;
+
+    background-image: linear-gradient(45deg,#df4881,#c430d7);
+
+    color: #fff;
+
+    border-radius: 30px;
+    border-top-right-radius: 0;
+
+    transition: 0.7s;
+}
+
+/* Button Hover Animation */
+.btn:hover{
+    border-top-right-radius: 30px;
+
+    transform: translateY(-5px);
+}
+
+/* Content Section */
+.content{
+    margin-top: 10%;
+    max-width: 600px;
+}
+
+/* Animated Heading */
+.content h1{
+    font-size: 70px;
+    color: #222;
+    line-height: 85px;
+
+    animation: leftmove 2s ease forwards;
+}
+
+/* Paragraph */
+.content p{
+    margin: 20px 0 30px;
+    color: #333;
+    font-size: 18px;
+}
+
+/* Main Person Image */
+.feature-img{
+    width: 420px;
+
+    position: absolute;
+    bottom: 0;
+    right: 6%;
+
+    /* Smooth Blend */
+    mix-blend-mode: multiply;
+
+    /* Slower Floating */
+    animation: float 6s ease-in-out infinite;
+}
+
+/* General Animation */
+.anim{
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    animation: moveup 2s linear forwards;
+}
+
+/* Animations */
+
+@keyframes moveup{
+    100%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes fadein{
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes zoom{
+    from{
+        transform: scale(1);
+    }
+
+    to{
+        transform: scale(1.05);
+    }
+}
+
+@keyframes leftmove{
+    from{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+/* Floating Image Animation */
+@keyframes float{
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-10px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
